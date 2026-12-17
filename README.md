@@ -4,11 +4,17 @@
 
 星耀枢纽不是又一个聊天窗口，而是一套**从入驻到交付**的工作流：用户入驻后直接获得可执行的首个行动计划、任务内 AI 小队、可确认的办事卡、可复用成果库与下一步任务流。
 
-## 公开展示页
+## 公网入口（可直接打开）
 
-仓库内置单文件展示页：`docs/index.html`（`docs/.nojekyll` 已就绪）。
+| 入口 | 地址 | 说明 |
+| --- | --- | --- |
+| GitHub 公开展示主页 | https://yjw0806.github.io/ | GitHub Pages，HTTPS 200 |
+| 完整交互展示页 | `docs/index.html`（本仓库内） | 单文件自包含，可点击体验「入驻第一分钟」 |
+| 公测落地页（数据可控） | https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3 | 含入驻第一分钟、数据可控、六步闭环、FAQ |
+| 长文页 | https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3/article.html | 《你的数据，得能带走、能核对》 |
+| 公测入口（带 sharecode） | https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&shareId=c69c24eb4e454f3fb753f0d9f654d048 | WorkBuddy 托管，更新后生效 |
 
-在仓库 **Settings → Pages** 中选择 **Deploy from a branch → main → /docs** 即可发布为 GitHub Pages；展示页完全自包含，不依赖外部脚本、字体或图片。
+`docs/index.html` 是完全自包含的展示页，不依赖外部脚本、字体或图片；`docs/.nojekyll` 已就绪。
 
 展示页包含：
 
@@ -85,4 +91,4 @@ zhilianhui-v2/
 
 - 本仓库为星耀枢纽的公开代码与文档仓库，不包含任何用户数据、密钥或生产数据库。
 - 移动端数据来自 WebKit / Chromium 仿真回归，不等同于实体真机实测；实体机复测需接入设备后补跑。
-- 当前本地发布入口与线上更新包需按实际部署环境配置。
+- 当前 P0 能力已在开发机完成构建与移动端仿真回归；公测公网入口由 WorkBuddy 托管，更新后生效。
