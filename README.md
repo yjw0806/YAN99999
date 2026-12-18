@@ -13,8 +13,7 @@
 ## 联系与加入
 
 - 邮箱：<1204776001@qq.com>
-- 电话 / 微信同号：<18103134557>
-- 微信群：扫码加入「星耀枢纽」交流群（群二维码 12 月 25 日前有效，失效请用邮箱或电话联系）
+- 微信群：扫码加入「星耀枢纽」交流群（群二维码 12 月 25 日前有效，失效请用邮箱联系）
 
 ![星耀枢纽微信群二维码](https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IfI1bdphUoz38exGnhucheEhnZ7)
 
