@@ -1,129 +1,77 @@
-# 星耀枢纽（YAN99999）
+# Zhilianhui (YAN99999) · English
 
-> 把 AI 扣进现实 —— 面向一人公司、独立开发者与小团队的 AI 落地工作台。
+> **Turn AI into real work** — an AI co-operations and execution workspace for one-person companies, indie builders and small teams.
 
-星耀枢纽不是又一个聊天窗口，而是一套**从入驻到交付**的工作流：用户入驻后直接获得可执行的首个行动计划、任务内 AI 小队、可确认的办事卡、可复用成果库与下一步任务流。
+**English landing page:** <https://yjw0806.github.io/en/> ｜ **中文版主页:** <https://yjw0806.github.io/>
+**First-minute guide (English):** <https://yjw0806.github.io/en/first-minute.html> ｜ **中文指南:** <https://yjw0806.github.io/first-minute.html>
 
-## 立即体验公测
+## Try the public beta
 
-- **公测入口（最新）**：<https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&shareId=f2c81f76de29416b8e2715f4aec4c9d1>
-- **公开展示主页（中文版）**：<https://yjw0806.github.io/>
-- **Public landing page (English)**：<https://yjw0806.github.io/en/>（`docs/index.html` 为英文入口，跳转至该页）
-- **入驻第一分钟指南**：<https://yjw0806.github.io/first-minute.html>
-- **数据可控落地页**：<https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3>
-- **长文页《你的数据，得能带走、能核对》**：<https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3/article.html>
+- **Public beta entry:** <https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&shareId=f2c81f76de29416b8e2715f4aec4c9d1>
+- **Data-control page:** <https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3>
+- **Long-form article (data ownership):** <https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3/article.html>
+- **Feedback:** [GitHub Issues](https://github.com/yjw0806/YAN99999/issues)
+- **Email:** 1204776001@qq.com
 
-公测已支持邮箱 / 短信验证码登录注册，注册即开通专属云存储（默认 200MB / 账号，单文件 20MB）；默认本机免费引擎优先，付费模型先明示费用。
+The beta supports email / SMS verification sign-in, gives every account private cloud storage (200MB by default, 20MB per file), and defaults to the local free engine first — paid models always show their cost before use.
 
-## 公开展示页
+## What it solves
 
-仓库内置双语文档站：
+Most AI tools hand you an empty input box after sign-up. Zhilianhui gives you a first completable task, **My First Action Plan**, right after onboarding. The in-task AI team drafts a reviewable action card in three stages; once you accept it, the card enters **My Outcomes**, and the next-step task flow plus **Start from this** carry you into the next session. The workspace never stops at a blank page.
 
-- 中文版：`site-root/index.html` → 发布为 <https://yjw0806.github.io/>
-- 英文版：`site-root/en/index.html` → 发布为 <https://yjw0806.github.io/en/>；`docs/index.html` 作为英文入口跳转至该页
-- 入驻指南：`site-root/first-minute.html`
+## What's new (Dec 19, 2026)
 
-两个页面一一对应，顶部可互切语言；均为自包含单文件，不依赖外部脚本或字体，仅微信群二维码为外部图片。
+- **Site-wide Chinese / English language system:** first-time visitors pick 中文 or English before the main UI mounts; the choice is saved to `zlh_language` and reused on later visits. A quick toggle sits above the username in the Stellar Engine and at the top of the user menu; main app and Stellar Engine stay in sync.
+- **Fewer pages, same features:** Image Studio, App Builder, Cross-border Tools and External AI Tools now share the four tabs of Creator Tools; Profile and My Star merged; Policy News and Living Services merged; Top-up, Withdraw and Transactions merged. Legacy routes redirect and the standalone `/launch` flow stays intact.
+- **12-seat Startup Co-pilot:** a one-line goal becomes an editable 8-module plan; twelve specialized seats execute task cards in dependency order.
+- **Dazhihui AI:** multi-model chat, tool calling and split-screen comparison, local free engine first.
+- **Joint operations & ledger:** joint projects, task marketplace, agreements, revenue accounting and commission settlement sheets in one workflow.
+- **Bilingual landing pages:** Chinese at <https://yjw0806.github.io/> and English at <https://yjw0806.github.io/en/>, mirrored section by section with a language switch at the top.
 
-## 2026-12-19 更新：中英文双语与体验整合
+## Core capabilities
 
-- 全站中英文语言系统：首次进入先选「中文 / English」，未选择前不进入主界面；选择后保存到 `zlh_language` 并全站沿用。
-- 星域引擎用户名胶囊上方与用户菜单顶部均提供快捷语言切换，主应用与星域引擎双向同步。
-- 合并重复页面入口而不减功能：图像工坊 / 应用生成器 / 跨境工具 / 外部 AI 工具合并为「创作工具」四页签；个人资料与我的星辰、政策资讯与民生服务、资金账户三页签分别合并；旧路由全部保留重定向，独立 `/launch` 保留。
-- 推广页同步升级为中文版（本页上方链接）与英文版（`/en/`），新增语言系统、创业陪跑 12 席、大智汇AI 与联营台账等能力说明。
-
-## 最新上线能力（2026-12-18）
-
-| 能力 | 用户可感知价值 |
-| --- | --- |
-| 邮箱 / 短信登录注册 | 支持邮箱与短信验证码登录注册，账号入口清晰、登录态按账号隔离 |
-| 专属云存储 | 注册即开通个人空间（默认 200MB / 账号、单文件 20MB），换设备登录同一账号原样取回 |
-| 渠道归因与推广监测 | 为 7 个预置渠道及自定义渠道生成专属归因链接 / 二维码；记录执行人、发布内容、发布位置与线索数；按日 / 周汇总效果并给出优化建议 |
-| 正式化合规与边界 | 用户协议 / 隐私政策 v1.1、站点公开帮助与合规页；平台仅提供信息撮合与流程工具服务，不托管资金、不提供履约担保、不代办结算 |
-
-## 联系与加入
-
-- 邮箱：<1204776001@qq.com>
-- 微信群：扫码加入「星耀枢纽」交流群（群二维码 12 月 25 日前有效，失效请用邮箱联系）
-
-![星耀枢纽微信群二维码](https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IfI1bdphUoz38exGnhucheEhnZ7)
-
-也可以在 [GitHub Issues](https://github.com/yjw0806/YAN99999/issues) 留言反馈。
-
-展示页包含：
-
-- **入驻后的第一分钟**：4 步可点击交互流程（入驻 → 首任务 → 确认采纳 → 基于此新建）
-- **6 个 P0 核心模块**：模块范围、对应场景与用户收益
-- **验收数据**：WebKit / Chromium 移动仿真各 15/15 通过、0 控制台错误、2/4 实时刷新
-- **典型使用场景**：第一次来 / 有具体任务 / 第二次回来
-
-## 核心能力（P0 已落地）
-
-| 模块 | 解决的问题 | 用户可感知价值 |
+| Module | Problem solved | User value |
 | --- | --- | --- |
-| 首次上手进度 | 入驻后不知道下一步做什么 | 4 步进度卡：入驻 → 首个计划 → 计划步骤 → 首份成果 |
-| 首任务《我的第一份行动计划》 | 注册完只剩空工作台 | 填入目标与现状，立即生成可执行行动草案 |
-| 下一步任务流 | 做完一步后没有承接 | 根据当前进度持续推荐下一步，不中断 |
-| 任务内 AI 小队与办事卡 | 普通问答无法落成可执行结果 | 3 阶段生成办事卡 → 用户确认采纳 → 自动计入成果 |
-| 我的成果与复用中心 | 成果散落、无法二次使用 | 集中查看真实成果，并「基于此新建」自动预填任务 |
-| 全链路状态反馈与流失补救 | 卡住后无人提醒 | 实时进度刷新、失败提示与首次流失补救 |
+| Onboarding progress | Not sure what to do after signing up | 4-step tracker: join → first plan → plan steps → first outcome |
+| First task: My First Action Plan | Empty workspace after registration | Enter goal + blocker, get an actionable draft immediately |
+| Next-step task flow | No follow-through after one step | Keeps recommending the next action based on progress |
+| In-task AI team & action cards | Plain Q&A rarely becomes a result | 3-stage action card draft → user accepts → saved to outcomes |
+| My Outcomes & Reuse Center | Outcomes scattered and not reusable | Review real outcomes; "Start from this" pre-fills a new task |
+| End-to-end status & recovery | Nobody tells you when you're stuck | Live progress, clear failure messages, first drop-off recovery |
+| Startup Co-pilot | Turning an idea into a plan is slow | One-line goal → editable 8-module plan, 12-seat task cards |
+| Dazhihui AI | Single model, single view | Multi-model chat, tool calls, split-screen, explicit paid-model cost |
+| Email / SMS auth & 200MB cloud storage | Entry and persistence | Per-account isolation, device management, session export, files follow the account |
+| Channel attribution & promotion tracking | Hard to see which channel brings leads | Dedicated links / QR codes per channel, daily / weekly summaries |
 
-## 产品定位
+## Product principles & boundaries
 
-- **把 AI 扣进现实**：每个功能都落到一个真实任务、一次确认、一份可复用成果。
-- **全程留痕、人工确认**：AI 输出默认标注为参考草案；发布、交易与对外承诺由用户确认。
-- **真实数据与真实空态**：不生成虚假数据，没有数据就展示可溯源的占位或空态。
-- **零费用优先**：默认走本机免费引擎，切换付费模型前明确提示费用。
+- **Turn AI into real work:** every feature lands on a real task, one confirmation and a reusable outcome.
+- **Human confirmation:** AI output is a reference draft; publishing, transactions, contracts and commitments are confirmed by the user.
+- **Real data only:** no fabricated numbers or fake lists; empty states are honest and traceable.
+- **Zero cost first:** local free engine by default; paid models disclose cost up front.
+- **Platform role boundary:** Zhilianhui provides information matching and workflow tooling only — it does not hold funds, guarantee performance or process settlements on users' behalf.
+- **English mode protection:** user nicknames, input, AI message bodies and real business records keep their original language and are never altered.
 
-## 典型使用场景
-
-1. **入驻即用**：注册完成后看到首次上手进度卡与首个可完成任务。
-2. **一句话出方案**：在工作台填写任务与背景，生成办事卡草案。
-3. **确认采纳即沉淀**：确认后的办事卡进入「我的成果」，首次上手进度自动推进。
-4. **成果复用**：从成果库点击「基于此新建」，回填任务并生成下一版。
-5. **持续复访**：下一步任务流、状态反馈与提醒把用户带回下一条任务。
-
-## 本地开发目录（源码仓库结构）
+## Repository layout
 
 ```text
-zhilianhui-v2/
-├── client/            # React + Vite + TypeScript 前端
-│   └── src/
-│       ├── api/       # startup-copilot 等接口封装
-│       ├── components/Dashboard/  # 首次上手、办事卡、下一步任务流
-│       ├── lib/       # request-gate / get-dedupe / 业务纯函数
-│       └── pages/     # Dashboard / MyResults 等页面
-├── backend/           # Python FastAPI 后端
-│   ├── api.py         # 路由入口
-│   ├── startup_copilot_module.py  # 首任务、办事卡、成果、漏斗
-│   └── tests/         # 后端单测
-├── scripts/
-│   ├── test-*.mjs     # 前后端契约与纯函数单测
-│   └── ops/
-│       ├── publish-pipeline.mjs   # 本地发布流水线
-│       └── mobile-p0-e2e.mjs      # 移动端 P0 主链路回归（WebKit / Chromium）
-└── docs/              # 产品、发布与验收文档
+docs/index.html            # Full English landing page (mirrors https://yjw0806.github.io/en/)
+site-root/index.html       # Chinese landing page (published to https://yjw0806.github.io/)
+site-root/en/index.html    # English landing page
+site-root/first-minute.html / site-root/en/first-minute.html   # First-minute guides (ZH / EN)
+site-root/llms.txt / site-root/sitemap.xml                     # Bilingual index & sitemap
 ```
 
-> 当前公开仓库包含 `README.md` 与 `docs/` 展示页；完整前后端源码尚未同步到本仓库，请勿将本地 `.env`、数据库、日志或密钥推送到公开仓库。
+> This public repository contains only documentation and promo pages. Full front-end/back-end source has not been synced here; never push `.env`, databases, logs or secrets.
 
-## 技术栈
+## Contact & community
 
-- 前端：React、Vite、TypeScript、Tailwind CSS、Axios
-- 后端：Python、FastAPI、SQLite
-- 移动端回归：Playwright（WebKit / Chromium 移动仿真）
-- 展示页：单文件 HTML + 内联 CSS / 原生 JS，无外部依赖
+- Email: <1204776001@qq.com>
+- WeChat group: scan the QR code below to join the Zhilianhui community (valid until Dec 25; email us if expired)
+- QR image: <https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IfI1bdphUoz38exGnhucheEhnZ7>
 
-## 质量与验收
+## Notes
 
-- 前端 TypeScript 类型检查通过
-- 请求去重回归：`node --test scripts/test-request-dedupe.mjs`
-- 移动端 P0 主链路：WebKit 仿真与 Chromium 仿真均 15/15 通过
-- 修复写操作后 3 秒内读到写前缓存的问题：写请求前后清空读缓存，关键进度接口显式绕过读去重
-
-## 说明
-
-- 本仓库为星耀枢纽的公开代码与文档仓库，不包含任何用户数据、密钥或生产数据库。
-- 移动端数据来自 WebKit / Chromium 仿真回归，不等同于实体真机实测；实体机复测需接入设备后补跑。
-- 公测入口由 WorkBuddy 托管；页面与渠道链接更新后，如打开仍看到旧界面，请刷新重试。
-- 渠道归因与推广监测的访问、线索数据均来自真实埋点与人工登记；无数据时显示真实空态，不填充虚构数值。
+- 中文版说明与最新动态见中文主页：<https://yjw0806.github.io/>
+- If you still see an older interface after updates, refresh or reopen the beta link.
+- Promo pages are self-contained single-file HTML with inline CSS and no external scripts or fonts; only the WeChat group QR code is an external image.
