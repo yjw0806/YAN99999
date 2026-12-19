@@ -7,7 +7,8 @@
 ## 立即体验公测
 
 - **公测入口（最新）**：<https://yan99999.app.workbuddy.host/?sharecode=ND276JLZXC&shareId=f2c81f76de29416b8e2715f4aec4c9d1>
-- **公开展示主页**：<https://yjw0806.github.io/>
+- **公开展示主页（中文版）**：<https://yjw0806.github.io/>
+- **Public landing page (English)**：<https://yjw0806.github.io/en/>（`docs/index.html` 为英文入口，跳转至该页）
 - **入驻第一分钟指南**：<https://yjw0806.github.io/first-minute.html>
 - **数据可控落地页**：<https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3>
 - **长文页《你的数据，得能带走、能核对》**：<https://zcnk2suezdsx.doubao.link/app/app_17m5psxsdh3/article.html>
@@ -16,7 +17,20 @@
 
 ## 公开展示页
 
-仓库内置单文件交互展示页：`docs/index.html`；面向公网的主页与入驻指南位于 `site-root/`（发布在 <https://yjw0806.github.io/>）。页面为自包含单文件，不依赖外部脚本或字体；仅微信群二维码为外部图片。
+仓库内置双语文档站：
+
+- 中文版：`site-root/index.html` → 发布为 <https://yjw0806.github.io/>
+- 英文版：`site-root/en/index.html` → 发布为 <https://yjw0806.github.io/en/>；`docs/index.html` 作为英文入口跳转至该页
+- 入驻指南：`site-root/first-minute.html`
+
+两个页面一一对应，顶部可互切语言；均为自包含单文件，不依赖外部脚本或字体，仅微信群二维码为外部图片。
+
+## 2026-12-19 更新：中英文双语与体验整合
+
+- 全站中英文语言系统：首次进入先选「中文 / English」，未选择前不进入主界面；选择后保存到 `zlh_language` 并全站沿用。
+- 星域引擎用户名胶囊上方与用户菜单顶部均提供快捷语言切换，主应用与星域引擎双向同步。
+- 合并重复页面入口而不减功能：图像工坊 / 应用生成器 / 跨境工具 / 外部 AI 工具合并为「创作工具」四页签；个人资料与我的星辰、政策资讯与民生服务、资金账户三页签分别合并；旧路由全部保留重定向，独立 `/launch` 保留。
+- 推广页同步升级为中文版（本页上方链接）与英文版（`/en/`），新增语言系统、创业陪跑 12 席、大智汇AI 与联营台账等能力说明。
 
 ## 最新上线能力（2026-12-18）
 
